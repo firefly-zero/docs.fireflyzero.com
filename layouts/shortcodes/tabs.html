@@ -11,7 +11,7 @@
     data-name="{{$tab.Name}}"
     {{ if not $index }}checked="checked"{{ end }}
   />
-  <label for="{{ printf "%s-%d" $group $index }}">
+  <label for="{{ printf "%s-%d" $group $index }}" title="{{- $tab.Name -}}">
     {{if eq $tab.Name "Rust" }}
       🦀
     {{else if eq $tab.Name "Go" }}
@@ -57,7 +57,6 @@
     {{else if eq $tab.Name "Windows" }}
       🪟
     {{end}}
-    {{- $tab.Name -}}
   </label>
   <div class="book-tabs-content markdown-inner">
     {{- .Content | $.Page.RenderString -}}
