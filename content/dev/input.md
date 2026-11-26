@@ -47,7 +47,7 @@ const buttons = ff.readButtons(.combined);
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const buttons = ff.readButtons(ff.Peer.combined());
@@ -151,7 +151,7 @@ if (maybePad) |pad| {
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const pad = ff.readPad(ff.Peer.combined());
@@ -249,7 +249,7 @@ const dpad = pad.toDPad4();
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 Not implemented.
 
@@ -369,7 +369,7 @@ pub export fn handle_menu(i: i32) void {
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 export function boot(): void {

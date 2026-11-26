@@ -47,7 +47,7 @@ const buttons = ff.readButtons(.combined);
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const pad = ff.readPad(ff.Peer.combined());
@@ -138,7 +138,7 @@ while (peers.next()) |peer| {
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const peers = getPeers().toArray();
@@ -256,7 +256,7 @@ if (maybeStash) |stash| {
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const stash = ff.loadStash(peer, buf);
@@ -378,7 +378,7 @@ while (peers.next()) |peer| {
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const me = ff.getMe();

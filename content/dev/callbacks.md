@@ -75,7 +75,7 @@ pub export fn update() void {
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 export function update(): void {
@@ -258,7 +258,7 @@ pub export fn render() void {
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 import * as ff from "firefly-as/assembly";

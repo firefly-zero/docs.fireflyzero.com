@@ -45,7 +45,7 @@ ff.clearScreen(.white);
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 ff.clearScreen(ff.Color.White);
@@ -155,7 +155,7 @@ ff.setColor(
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 import * as ff from "firefly-as/assembly";
@@ -278,7 +278,7 @@ ff.drawTriangle(
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 ff.drawTriangle(
@@ -432,7 +432,7 @@ const img = file.toImage();
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const file = ff.loadFile("img");
@@ -510,7 +510,7 @@ ff.drawImage(image, .{ .x = 60, .y = 10 });
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 ff.drawImage(image, ff.Point.new(60, 10));
@@ -589,7 +589,7 @@ ff.drawSubImage(sub, .{120, 100});
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const sub = image.sub(Point.new(10, 10), Size.new(10, 10));
@@ -690,7 +690,7 @@ ff.drawText("Welcome, adventurer!", font, .{ .x = 60, .y = 10 });
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 ff.drawText("Welcome, adventurer!", font, ff.Point.new(60, 10));
@@ -774,7 +774,7 @@ image := firefly.NewImage(firefly.Size{W: 120, H: 120}, firefly.ColorBlack)
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const image = ff.Canvas.new(ff.Size.new(120, 120), ff.Color.Black);
@@ -852,7 +852,7 @@ ff.unsetCanvas();
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 ff.setCanvas(image);
@@ -999,7 +999,7 @@ ff.drawNineSlice(sub, .{120, 100}, .{50, 40});
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const sub = image.sub(Point.new(10, 10), Size.new(10, 10));

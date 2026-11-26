@@ -96,7 +96,7 @@ const settings = ff.getSettings(me);
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const me = ff.getMe();

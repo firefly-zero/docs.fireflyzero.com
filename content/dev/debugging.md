@@ -88,7 +88,7 @@ pub export fn cheat(cmd: i32, val: i32) i32 {
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 export function cheat(cmd: i32, val: i32): i32 {
@@ -284,7 +284,7 @@ ff.logDebug("after bar");
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 import * as ff from "firefly-as/assembly";

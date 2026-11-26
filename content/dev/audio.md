@@ -64,7 +64,7 @@ pub export fn boot() void {
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 import "firefly-as/assembly";
@@ -151,7 +151,7 @@ _ = ff.audio.out.add.sine(.g4, 0.0);
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 audio.OUT.addSine(audio.Freq.C4, 0);
@@ -218,7 +218,7 @@ _ = gain.add.sine(.a4, 0.0);
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const gain = audio.OUT.addGain(0.5);
@@ -295,7 +295,7 @@ _ = gain.add.sine(.a4, 0.0);
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const gain = audio.OUT.addGain(0.0);
@@ -389,7 +389,7 @@ ff.audio.out.add.file("muzak");
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 audio.OUT.addFile("muzak");

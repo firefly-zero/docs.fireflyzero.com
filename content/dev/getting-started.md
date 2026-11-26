@@ -17,12 +17,12 @@ Firefly Zero supports lots of programming languages:
 * <img src="/icons/zig.svg" width="128" height="128" alt="logo" class="pl-icon"/> Zig
 * <img src="/icons/odin.svg" width="128" height="128" alt="logo" class="pl-icon"/> Odin
 * <img src="/icons/moonbit.svg" width="128" height="128" alt="logo" class="pl-icon"/> MoonBit
-* <img src="/icons/nelua.svg" width="128" height="128" alt="logo" class="pl-icon"/> Nelua (a faster version of Lua)
-* <img src="/icons/as.svg" width="128" height="128" alt="logo" class="pl-icon"/> AssemblyScript (a subset of TypeScript)
+* <img src="/icons/nelua.svg" width="128" height="128" alt="logo" class="pl-icon"/> Nelua (a faster version of <img src="/icons/lua.svg" width="128" height="128" alt="logo" class="pl-icon"/> Lua)
+* <img src="/icons/as.svg" width="128" height="128" alt="logo" class="pl-icon"/> AssemblyScript (a subset of <img src="/icons/ts.svg" width="128" height="128" alt="logo" class="pl-icon"/> TypeScript)
 
 Experimental:
 
-* <img src="/icons/lua.svg" width="128" height="128" alt="logo" class="pl-icon"/> Lua (prefer using Nelua instead)
+* <img src="/icons/lua.svg" width="128" height="128" alt="logo" class="pl-icon"/> Lua (prefer using <img src="/icons/nelua.svg" width="128" height="128" alt="logo" class="pl-icon"/> Nelua instead)
 * <img src="/icons/elixir.svg" width="128" height="128" alt="logo" class="pl-icon"/> Elixir
 
 For simple apps and games, it's a good idea to stick to what you already know. But if you're ready to learn something new for better results, we recommend using Go. It's easy to learn, sufficiently fast, and memory-safe.
@@ -55,7 +55,7 @@ rustup target add wasm32-unknown-unknown
 [Install Zig](https://ziglang.org/download/). Make sure to select the latest stable release, NOT a "master" build.
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 [Install Node.js and npm](https://nodejs.org/en/download/current).
 
@@ -140,7 +140,7 @@ ff new --lang=zig hello-world
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```bash
 ff new --lang=as hello-world
@@ -377,7 +377,7 @@ And take a look at resources for your language:
 * [Learn Zig](https://zig.guide/)
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 * [SDK source code](https://github.com/firefly-zero/firefly-as)
 * [Learn AssemblyScript](https://www.assemblyscript.org/concepts.html)

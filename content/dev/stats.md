@@ -65,7 +65,7 @@ const eat100Apples: ff.Badge = 3;
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const BITE_SELF = ff.Badge.new(1);
@@ -151,7 +151,7 @@ const progress = ff.addProgress(peer, eat100Apples, 1);
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const progress = ff.addProgress(peer, EAT_100_APPLES, 1);
@@ -250,7 +250,7 @@ const levelBegin: ff.Board = 2;
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const LEVEL_INTRO = ff.Board.new(1);
@@ -326,7 +326,7 @@ const best = ff.addScore(peer, levelIntro, 100);
 ```
 
 {{< /tab >}}
-{{< tab "TS" >}}
+{{< tab "AssemblyScript" >}}
 
 ```ts
 const best = ff.addScore(peer, LEVEL_INTRO, 100);
