@@ -84,7 +84,7 @@ export function update(): void {
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 #include "./vendor/firefly/firefly.c"
@@ -283,7 +283,7 @@ export function render(): void {
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 #include "./vendor/firefly/firefly.c"

@@ -54,7 +54,7 @@ const buttons = ff.readButtons(ff.Peer.combined());
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Buttons buttons = read_buttons(COMBINED);
@@ -161,7 +161,7 @@ if (pad !== null) {
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Pad pad = read_pad(COMBINED);
@@ -254,7 +254,7 @@ const dpad = pad.toDPad4();
 Not implemented.
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 DPad4 dpad = pad_to_dpad4(pad);
@@ -384,7 +384,7 @@ export function handle_menu(i: i32): void {
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 BOOT void boot()

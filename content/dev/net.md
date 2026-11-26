@@ -55,7 +55,7 @@ const buttons = ff.readButtons(ff.Peer.combined());
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Pad pad = read_pad(COMBINED);
@@ -150,7 +150,7 @@ for (const peer in peers) {
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Peers peers = get_peers()
@@ -266,7 +266,7 @@ if (stash !== null) {
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Stash stash = load_stash(peer, buf);
@@ -391,7 +391,7 @@ for (const peer in peers) {
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Peers peers = get_peers();
@@ -493,7 +493,7 @@ const idx = ff.getRandom() % peers.len();
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Peer peers = get_peers();

@@ -104,7 +104,7 @@ export function cheat(cmd: i32, val: i32): i32 {
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 CHEAT int32_t cheat(int32_t cmd, int32_t val) {
@@ -296,7 +296,7 @@ ff.logDebug("after bar");
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 log_debug("before foo");

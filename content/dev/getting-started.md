@@ -25,7 +25,7 @@ Experimental:
 * <img src="/icons/lua.svg" width="128" height="128" alt="logo" class="pl-icon"/> Lua (prefer using <img src="/icons/nelua.svg" width="128" height="128" alt="logo" class="pl-icon"/> Nelua instead)
 * <img src="/icons/elixir.svg" width="128" height="128" alt="logo" class="pl-icon"/> Elixir
 
-For simple apps and games, it's a good idea to stick to what you already know. But if you're ready to learn something new for better results, we recommend using Go. It's easy to learn, sufficiently fast, and memory-safe.
+For simple apps and games, it's a good idea to stick to what you already know. But if you're ready to learn something new for better results, we recommend using <img src="/icons/go.svg" width="128" height="128" alt="logo" class="pl-icon"/> Go. It's easy to learn, sufficiently fast, and memory-safe.
 
 For simple adventure games, it's also possible to use [Bulb]({{< ref "/dev/bulb/" >}}) or [Bitsy](https://bitsy.org/).
 
@@ -60,7 +60,7 @@ rustup target add wasm32-unknown-unknown
 [Install Node.js and npm](https://nodejs.org/en/download/current).
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 The preferred way to build a C (or C++) app is using [wasi-sdk](https://github.com/WebAssembly/wasi-sdk):
 

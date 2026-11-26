@@ -52,7 +52,7 @@ ff.clearScreen(ff.Color.White);
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 clear_screen(WHITE)
@@ -163,7 +163,7 @@ ff.setColor(ff.Color.Red, ff.RGB.new(255, 0, 0));
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 #include "./vendor/firefly/firefly.c"
@@ -440,7 +440,7 @@ const img = file.toImage();
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 // We know the image size in advance.
@@ -597,7 +597,7 @@ ff.drawSubImage(sub, Point.new(120, 100));
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Point p1 = {10, 10};
@@ -781,7 +781,7 @@ const image = ff.Canvas.new(ff.Size.new(120, 120), ff.Color.Black);
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 // TODO: Canvas not supported by C yet.
@@ -862,7 +862,7 @@ ff.unsetCanvas();
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 // TODO: Canvas not supported by C yet.
@@ -1007,7 +1007,7 @@ ff.drawNineSlice(sub, Point.new(120, 100), Size.new(50, 40));
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Point p1 = {10, 10};

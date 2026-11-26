@@ -74,7 +74,7 @@ const EAT_100_APPLES = ff.Badge.new(3);
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 const Badge BITE_SELF = 1;
@@ -158,7 +158,7 @@ const progress = ff.addProgress(peer, EAT_100_APPLES, 1);
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Progress progress = add_progress(peer, EAT_100_APPLES, 1);
@@ -258,7 +258,7 @@ const LEVEL_BEGIN = ff.Board.new(2);
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 const Board LEVEL_INTRO = 1;
@@ -333,7 +333,7 @@ const best = ff.addScore(peer, LEVEL_INTRO, 100);
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Score best = add_score(peer, LEVEL_INTRO, 100);

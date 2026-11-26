@@ -76,7 +76,7 @@ export function boot(): void {
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 #include "./vendor/firefly/firefly.c"
@@ -160,7 +160,7 @@ audio.OUT.addSine(audio.Freq.G4, 0);
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 add_sine(OUT, 261.626, 0.0);
@@ -226,7 +226,7 @@ gain.addSine(audio.Freq.A4, 0);
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 AudioNode gain = add_gain(OUT, 0.5);
@@ -308,7 +308,7 @@ gain.addSine(audio.Freq.A4, 0);
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 AudioNode gain = add_gain(OUT, 0.0);
@@ -396,7 +396,7 @@ audio.OUT.addFile("muzak");
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 add_file(OUT, "muzak")

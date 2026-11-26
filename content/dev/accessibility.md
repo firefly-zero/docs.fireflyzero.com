@@ -104,7 +104,7 @@ const settings = ff.getSettings(me);
 ```
 
 {{< /tab >}}
-{{< tab "C/C++" >}}
+{{< tab "C" >}}
 
 ```c
 Peer me = get_me();
