@@ -76,10 +76,17 @@ let buttons = @firefly.read_buttons(Peer::combined());
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local buttons = firefly.read_buttons(firefly.Peer.combined)
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
-buttons = firefly.read_buttons(firefly.COMBINED);
+local buttons = firefly.read_buttons(firefly.COMBINED)
 ```
 
 {{< /tab >}}
@@ -187,6 +194,16 @@ match maybe_pad {
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local pad, touched = ff.read_pad(ff.Peer.combined);
+if touched then
+    -- ...
+end
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
@@ -255,6 +272,13 @@ dpad := firefly.dpad4(pad);
 
 ```moonbit
 let dpad = pad.as_dpad4();
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local dpad = pad.to_dpad4()
 ```
 
 {{< /tab >}}
@@ -423,6 +447,25 @@ pub fn handle_menu(i: i32) -> Unit {
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+openInv: ff.MenuItem = 1
+
+local function boot()
+    ff.add_menu_item(openInv, "open inventory")
+end
+
+local function handle_menu(i: ff.MenuItem): void
+    if i == openInv then
+        open_inventory()
+    end
+end
+
+## ff.value.init({boot=boot, handle_menu=handle_menu})
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
@@ -430,7 +473,7 @@ function boot()
     firefly.add_menu_item(1, "open inventory")
 end
 
-function handle_menu(i: i32)
+function handle_menu(i)
     if i == 1 then
         open_inventory()
     end

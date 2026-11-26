@@ -133,6 +133,19 @@ and then in `moon.pkg.json`:
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local ff = require 'firefly'
+
+local function update()
+    -- ...
+end
+
+## ff.value.init({update=update})
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
@@ -337,6 +350,24 @@ pub fn render() -> Unit {
         Red,
     )
 }
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+function boot()
+    font = firefly.load_file("font").to_font()
+end
+
+function render()
+    firefly.draw_text(
+        "hello",
+        font,
+        {x=20, y=10},
+        firefly.Color.Red,
+    );
+end
 ```
 
 {{< /tab >}}

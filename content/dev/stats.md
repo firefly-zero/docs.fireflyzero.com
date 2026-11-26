@@ -103,6 +103,15 @@ let EAT_100_APPLES: Badge = Badge::new(3)
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+BITE_SELF = ff.Badge{1}
+BITE_OTHER = ff.Badge{2}
+EAT_100_APPLES = ff.Badge{3}
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
@@ -167,6 +176,13 @@ Progress progress = add_progress(peer, EAT_100_APPLES, 1);
 
 ```moonbit
 let progress = @firefly.add_progress(peer, EAT_100_APPLES, 1)
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local progress = firefly.add_progress(peer, EAT_100_APPLES, 1)
 ```
 
 {{< /tab >}}
@@ -268,6 +284,14 @@ let LEVEL_BEGIN: Board = Board::new(2)
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+LEVEL_INTRO = ff.Board{1}
+LEVEL_BEGIN = ff.Board{2}
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
@@ -327,6 +351,13 @@ best := firefly.add_score(peer, LEVEL_INTRO, 100);
 
 ```moonbit
 let best = @firefly.add_score(peer, LEVEL_INTRO, 100)
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local best = ff.add_score(peer, LEVEL_INTRO, 100)
 ```
 
 {{< /tab >}}

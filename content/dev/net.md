@@ -80,11 +80,19 @@ let buttons = @firefly.read_buttons(Peer::combined())
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local pad = ff.read_pad(ff.Peer.combined);
+local buttons = ff.read_buttons(ff.Peer.combined);
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
-pad = firefly.read_pad(firefly.COMBINED);
-buttons = firefly.read_buttons(firefly.COMBINED);
+local pad = firefly.read_pad(firefly.COMBINED);
+local buttons = firefly.read_buttons(firefly.COMBINED);
 ```
 
 {{< /tab >}}
@@ -182,14 +190,26 @@ for peer in peers {
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local peers = ff.get_peers().to_span()
+for i = 1,#peers do
+    local peer = peers[i]
+    local pad = ff.read_pad(peer)
+    local buttons = ff.read_buttons(peer)
+end
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
-peers = firefly.get_peers()
+local peers = firefly.get_peers()
 for i = 1,#peers do
-    peer = peers[i]
-    pad = firefly.read_pad(peer);
-    buttons = firefly.read_buttons(peer);
+    local peer = peers[i]
+    local pad = firefly.read_pad(peer)
+    local buttons = firefly.read_buttons(peer)
 end
 ```
 
@@ -279,12 +299,22 @@ if stash.length() != 0 {
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local stash = ff.load_stash(peer)
+if length(stash) ~= 0 then
+    firefly.save_stash(peer, stash)
+end
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
-stash = firefly.load_stash(peer)
-if length(stash) != 0 then
-    firefly.save_stash(peer, stash);
+local stash = firefly.load_stash(peer)
+if length(stash) ~= 0 then
+    firefly.save_stash(peer, stash)
 end
 ```
 
@@ -400,11 +430,25 @@ for peer in peers {
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local peers = ff.get_peers()
+local me = ff.get_me()
+for i = 1,#peers do
+    local peer = peers[i]
+    if me == peer then
+        -- ...
+    end
+end
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
-peers = firefly.get_peers()
-me = firefly.get_me()
+local peers = firefly.get_peers().to_span()
+local me = firefly.get_me()
 for i = 1,#peers do
     local peer = peers[i]
     if peer == me then
@@ -472,6 +516,15 @@ peer := peers[idx]
 let peers = @firefly.get_peers()
 let idx = @firefly.get_random() % peers.length()
 let peer = peers.to_array()[idx]
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local peers = ff.get_peers().to_span()
+local idx = ff.get_random() % #peers
+local peer = peers[idx]
 ```
 
 {{< /tab >}}

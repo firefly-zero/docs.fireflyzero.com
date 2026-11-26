@@ -128,11 +128,19 @@ let settings = @firefly.get_settings(me)
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local me = ff.get_me()
+local settings = ff.get_settings(me)
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
-me = firefly.get_me()
-settings = firefly.get_settings(me)
+local me = firefly.get_me()
+local settings = firefly.get_settings(me)
 ```
 
 {{< /tab >}}

@@ -73,6 +73,13 @@ firefly.clear_screen(firefly.Color.White)
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+ff.clear_screen(firefly.Color.White)
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
@@ -177,6 +184,13 @@ firefly.set_color(firefly.Color.Red, color)
 
 ```moonbit
 @firefly.set_color(Color::Red, RGB::new(0xff, 0x00, 0x00))
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+ff.set_color(ff.Color.Red, {r=0xff, g=0x00, b=0x00})
 ```
 
 {{< /tab >}}
@@ -336,6 +350,22 @@ using @firefly {type Point, type Style};
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+ff.draw_triangle(
+    {x=60, y=10},
+    {x=40, y=40},
+    {x=80, y=40},
+    {
+        fill_color=ff.Color.LightGray,
+        stroke_color=ff.Color.DarkBlue,
+        stroke_width=1,
+    },
+)
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
@@ -439,10 +469,18 @@ let file = @firefly.load_file("img");
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local file = ff.load_file("img")
+local image = file.to_image()
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
-file = firefly.load_file("img");
+local image = firefly.load_file("img")
 ```
 
 {{< /tab >}}
@@ -505,6 +543,13 @@ firefly.draw_image(image, firefly.p(60, 10))
 
 ```moonbit
 @firefly.draw_image(image, Point::new(60, 10));
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+ff.draw_image(image, {x=60, y=10})
 ```
 
 {{< /tab >}}
@@ -576,6 +621,14 @@ firefly.draw_sub_image(sub, firefly.p(120, 100))
 ```moonbit
 let sub = image.sub(Point::new(10, 10), Size::new(10, 10));
 @firefly.draw_sub_image(sub, Point::new(120, 100));
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+local sub = image.sub({x=10, y=10}, {w=10, h=10})
+ff.draw_sub_image(sub, {x=120, y=100})
 ```
 
 {{< /tab >}}
@@ -673,6 +726,13 @@ firefly.draw_text("Welcome, adventurer!", font, firefly.p(60, 10))
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+ff.draw_text("Welcome, adventurer!", font, {x=60, y=10})
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
@@ -739,6 +799,13 @@ image := firefly.empty_image(firefly.s(120, 120), firefly.Color.Black)
 
 ```moonbit
 let image = Image::new(Size::new(120, 120), Black)
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+-- TODO: Creating images in runtime not supported by Nelua yet
 ```
 
 {{< /tab >}}
@@ -819,6 +886,16 @@ firefly.unset_canvas()
 // fill canvas with white color
 @firefly.clear_screen(White)
 @firefly.unset_canvas()
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+ff.set_canvas(image)
+-- fill canvas with white color
+ff.clear_screen(ff.Color.White)
+ff.unset_canvas()
 ```
 
 {{< /tab >}}
@@ -955,6 +1032,14 @@ firefly.draw_nine_slice(sub, firefly.p(120, 100), firefly.s(50, 40))
 ```moonbit
 let sub = image.sub(Point::new(10, 10), Size::new(10, 10));
 @firefly.draw_nine_slice(sub, Point::new(120, 100), Size::new(50, 40));
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```nelua
+local sub = image.sub({x=10, y=10}, {w=10, h=10})
+ff.draw_nine_slice(sub, {x=120, y=100}, {w=50, h=40})
 ```
 
 {{< /tab >}}

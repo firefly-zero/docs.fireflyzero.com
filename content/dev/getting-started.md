@@ -17,11 +17,12 @@ Firefly Zero supports lots of programming languages:
 * ⚡️ Zig
 * 🐦‍⬛ Odin
 * 🐰 MoonBit
+* 🌚 Nelua (a faster version of Lua)
 * 🟦 AssemblyScript (a subset of TypeScript)
 
 Experimental:
 
-* 🌙 Lua
+* 🌙 Lua (prefer using Nelua instead)
 * 🧪 Elixir
 
 For simple apps and games, it's a good idea to stick to what you already know. But if you're ready to learn something new for better results, we recommend using Go. It's easy to learn, sufficiently fast, and memory-safe.
@@ -85,6 +86,15 @@ The preferred way to build a C (or C++) app is using [wasi-sdk](https://github.c
 ```bash
 curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash
 ```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+1. [Install Nelua compiler](https://nelua.io/installing/).
+1. Install [wasi-sdk](https://github.com/WebAssembly/wasi-sdk):
+    1. Go to [wasi-sdk releases](https://github.com/WebAssembly/wasi-sdk/releases).
+    1. Download and install the latest release for your OS.
+    1. This should install wasi-sdk into `/opt/wasi-sdk`. If you used an alternative installation method and installed wasi-sdk in a different place, provide the absolute path to it in the `WASI_SDK_PATH` environment variable.
 
 {{< /tab >}}
 {{< tab "Lua" >}}
@@ -162,6 +172,13 @@ ff new --lang=odin hello-world
 
 ```bash
 ff new --lang=moon hello-world
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```bash
+ff new --lang=nelua hello-world
 ```
 
 {{< /tab >}}
@@ -389,6 +406,14 @@ And take a look at resources for your language:
 * [SDK source code](https://github.com/firefly-zero/firefly-moon)
 * [SDK API docs](https://mooncakes.io/docs/firefly/firefly)
 * [Learn MoonBit](https://docs.moonbitlang.com/en/latest/language/fundamentals.html)
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+* [SDK source code](https://github.com/firefly-zero/firefly-nelua) (with code examples)
+* [Learn Lua](https://www.tutorialspoint.com/lua/index.htm)
+* [Learn Nelua](https://nelua.io/overview/)
+* [Nelua standard library](https://nelua.io/libraries/) (especially [math](https://nelua.io/libraries/#math))
 
 {{< /tab >}}
 {{< tab "Lua" >}}

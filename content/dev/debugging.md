@@ -159,6 +159,24 @@ pub fn cheat(cmd: Int, val: Int) -> Int {
 ```
 
 {{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+function cheat(cmd: integer, val: integer): void
+    if cmd == 1 then
+        return get_health()
+    end
+    if cmd == 2 then
+        set_health(val)
+        return 1
+    end
+    return 0
+end
+
+## ff.value.init({cheat=cheat})
+```
+
+{{< /tab >}}
 {{< tab "Lua" >}}
 
 ```lua
@@ -289,7 +307,7 @@ log_debug("after bar");
 ```
 
 {{< /tab >}}
-{{< tab "odin" >}}
+{{< tab "Odin" >}}
 
 ```go
 firefly.log_debug("before foo")
@@ -308,6 +326,17 @@ foo()
 @firefly.log_debug("before bar")
 bar()
 @firefly.log_debug("after bar")
+```
+
+{{< /tab >}}
+{{< tab "Nelua" >}}
+
+```lua
+ff.log_debug("before foo")
+foo()
+ff.log_debug("before bar")
+bar()
+ff.log_debug("after bar")
 ```
 
 {{< /tab >}}
