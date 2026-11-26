@@ -3,7 +3,11 @@
 version: "3"
 
 vars:
-  HUGO_VERSION: "0.164.0"
+  # The last slop-free release is v0.153.5.
+  # The first Copilot-authored commit is on 2025-12-27
+  # (1deec99bba2a6b7be42b9e2623fa25d1e5a6955b)
+  # and was shipped in v0.154.0.
+  HUGO_VERSION: "0.153.5"
   HUGO_RELEASES: https://github.com/gohugoio/hugo/releases/download/
 
 tasks:
@@ -24,9 +28,9 @@ tasks:
     status:
       - test -d themes/hugo-book
     cmds:
-      - wget https://github.com/alex-shpak/hugo-book/archive/refs/tags/v0.14.0.tar.gz
-      - defer: rm v0.14.0.tar.gz
-      - tar -xvf ./v0.14.0.tar.gz
+      - wget https://github.com/alex-shpak/hugo-book/archive/refs/tags/v13.tar.gz
+      - defer: rm v13.tar.gz
+      - tar -xvf ./v13.tar.gz
       - mkdir -p themes/
       - mv hugo-book-* themes/hugo-book
 
