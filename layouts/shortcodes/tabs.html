@@ -13,49 +13,45 @@
   />
   <label for="{{ printf "%s-%d" $group $index }}" title="{{- $tab.Name -}}">
     {{if eq $tab.Name "Rust" }}
-      🦀
+      <img src="/icons/rust.svg" width="128" height="128"/>
     {{else if eq $tab.Name "Go" }}
-      🏃
+      <img src="/icons/go.svg" width="128" height="128"/>
     {{else if eq $tab.Name "Zig" }}
-      ⚡️
+      <img src="/icons/zig.svg" width="128" height="128"/>
     {{else if eq $tab.Name "Python" }}
-      🐍
+      <img src="/icons/python.svg" width="128" height="128"/>
     {{else if eq $tab.Name "Elixir" }}
-      🧪
+      <img src="/icons/elixir.svg" width="128" height="128"/>
     {{else if eq $tab.Name "C" }}
-      🐀
+      <img src="/icons/c.svg" width="128" height="128"/>
     {{else if eq $tab.Name "C++" }}
-      🐀
+      <img src="/icons/cpp.svg" width="128" height="128"/>
     {{else if eq $tab.Name "C/C++" }}
-      🐀
+      <img src="/icons/cpp.svg" width="128" height="128"/>
     {{else if eq $tab.Name "JavaScript" }}
-      ☕️
+      <img src="/icons/js.svg" width="128" height="128"/>
     {{else if eq $tab.Name "Lua" }}
-      🌙
+      <img src="/icons/lua.svg" width="128" height="128"/>
     {{else if eq $tab.Name "Nelua" }}
-      🌚
+      <img src="/icons/nelua.svg" width="128" height="128"/>
     {{else if eq $tab.Name "Bitsy" }}
-      🐈‍⬛
+      <img src="/icons/bitsy.svg" width="128" height="128"/>
     {{else if eq $tab.Name "Bulb" }}
-      💡
+      <img src="/icons/bulb.svg" width="128" height="128"/>
     {{else if eq $tab.Name "MoonBit" }}
-      🐰
+      <img src="/icons/moonbit.svg" width="128" height="128"/>
     {{else if eq $tab.Name "Odin" }}
-      🐦‍⬛
+      <img src="/icons/odin.svg" width="128" height="128"/>
     {{else if eq $tab.Name "TS" }}
-      🟦
+      <img src="/icons/ts.svg" width="128" height="128"/>
     {{else if eq $tab.Name "AS" }}
-      🟦
-    {{else if eq $tab.Name "Ruby" }}
-      💎
-    {{else if eq $tab.Name "LISP" }}
-      ☯️
+      <img src="/icons/as.svg" width="128" height="128"/>
     {{else if eq $tab.Name "Linux" }}
-      🐧
+      <img src="/icons/linux.svg" width="128" height="128"/>
     {{else if eq $tab.Name "OS X" }}
-      🍏
+      <img src="/icons/apple.svg" width="128" height="128"/>
     {{else if eq $tab.Name "Windows" }}
-      🪟
+      <img src="/icons/windows.svg" width="128" height="128"/>
     {{end}}
   </label>
   <div class="book-tabs-content markdown-inner">

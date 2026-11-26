@@ -11,19 +11,19 @@ params:
 
 Firefly Zero supports lots of programming languages:
 
-* 🦀 Rust
-* 🏃 Go
-* 🐀 C and C++
-* ⚡️ Zig
-* 🐦‍⬛ Odin
-* 🐰 MoonBit
-* 🌚 Nelua (a faster version of Lua)
-* 🟦 AssemblyScript (a subset of TypeScript)
+* <img src="/icons/rust.svg" width="128" height="128" alt="logo" class="pl-icon"/> Rust
+* <img src="/icons/go.svg" width="128" height="128" alt="logo" class="pl-icon"/> Go
+* <img src="/icons/c.svg" width="128" height="128" alt="logo" class="pl-icon"/> C and C++
+* <img src="/icons/zig.svg" width="128" height="128" alt="logo" class="pl-icon"/> Zig
+* <img src="/icons/odin.svg" width="128" height="128" alt="logo" class="pl-icon"/> Odin
+* <img src="/icons/moonbit.svg" width="128" height="128" alt="logo" class="pl-icon"/> MoonBit
+* <img src="/icons/nelua.svg" width="128" height="128" alt="logo" class="pl-icon"/> Nelua (a faster version of Lua)
+* <img src="/icons/as.svg" width="128" height="128" alt="logo" class="pl-icon"/> AssemblyScript (a subset of TypeScript)
 
 Experimental:
 
-* 🌙 Lua (prefer using Nelua instead)
-* 🧪 Elixir
+* <img src="/icons/lua.svg" width="128" height="128" alt="logo" class="pl-icon"/> Lua (prefer using Nelua instead)
+* <img src="/icons/elixir.svg" width="128" height="128" alt="logo" class="pl-icon"/> Elixir
 
 For simple apps and games, it's a good idea to stick to what you already know. But if you're ready to learn something new for better results, we recommend using Go. It's easy to learn, sufficiently fast, and memory-safe.
 
