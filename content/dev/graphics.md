@@ -913,6 +913,8 @@ Some of the functions most commonly used with canvas:
 * `flip_x`: flip the image horizontally.
 * `flip_y`: flip the image vertically.
 * `flip_x` + `flip_y`: rotate the image 180 degrees.
+* `replace_color`: replace one color with another.
+* `swap_colors`: swap two colors.
 * `clear_screen`: fill the image with a color.
 * `draw_point` (and other `draw_` functions): draw on the image.
 
@@ -959,7 +961,7 @@ In Firefly, you can load a spritesheet as an `Image` and then select and render 
 {{< hint info >}}
 **Advanced: single-sprite tiling**
 
-When a screen area (or maybe the whole screen?) needs to be tiled with the same sprite, `draw_sub_tile` can be used. This is not a very common scenario (make sure to add little variations to your tiles to make it look less repetitive!) but in case you ever need it, it's there for you.
+When a screen area (or maybe the whole screen?) needs to be tiled with the same sprite, `draw_tile` or `draw_sub_tile` can be used. This is not a very common scenario (make sure to add little variations to your tiles to make it look less repetitive!) but in case you ever need it, it's there for you.
 {{< /hint >}}
 
 ### 9️⃣ Nine-slice

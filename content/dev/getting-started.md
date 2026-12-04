@@ -13,7 +13,7 @@ Firefly Zero supports lots of programming languages:
 
 * <img src="/icons/rust.svg" width="128" height="128" alt="logo" class="pl-icon"/> Rust
 * <img src="/icons/go.svg" width="128" height="128" alt="logo" class="pl-icon"/> Go
-* <img src="/icons/c.svg" width="128" height="128" alt="logo" class="pl-icon"/> C and C++
+* <img src="/icons/c.svg" width="128" height="128" alt="logo" class="pl-icon"/> C and <img src="/icons/cpp.svg" width="128" height="128" alt="logo" class="pl-icon"/> C++
 * <img src="/icons/zig.svg" width="128" height="128" alt="logo" class="pl-icon"/> Zig
 * <img src="/icons/odin.svg" width="128" height="128" alt="logo" class="pl-icon"/> Odin
 * <img src="/icons/moonbit.svg" width="128" height="128" alt="logo" class="pl-icon"/> MoonBit
