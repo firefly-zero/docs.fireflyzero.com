@@ -22,4 +22,8 @@ This policy is not open to discussion. Any content submitted that is clearly lab
 
 ## 🤔 Why
 
-There is a lot written about the [harm that LLMs cause to the world](https://en.wikipedia.org/wiki/Artificial_intelligence_controversies) and we'll not go into much details here. LLMs destroy environment, internet, books, expert knowledge, creativity, equality, human connection, and trust. Every time you use such tools, you're making the whole world worse in exchange for a little personal convenience.
+There is a lot written about the harm that LLMs cause to the world [[1]] [[2]] [[3]] and we'll not go into much details here. They destroy environment, internet, books, expert knowledge, creativity, equality, human connection, and trust. This also applies to local LLMs. Every time you use such tools, you're making the whole world worse in exchange for a little personal convenience.
+
+[1]: https://en.wikipedia.org/wiki/Artificial_intelligence_controversies
+[2]: https://whynoai.info/
+[3]: https://eugenrochko.com/robots
