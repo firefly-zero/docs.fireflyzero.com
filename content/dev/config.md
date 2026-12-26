@@ -27,6 +27,19 @@ Optional:
 * `boards` (table): see [Badges and scores]({{< ref "stats.md#-boards" >}}).
 * `palettes` (table): see [Images]({{< ref "graphics.md#-images" >}}).
 
+{{< hint info >}}
+If your code editor support JSON Schema for TOML files, you can add our schema: `https://docs.fireflyzero.com/firefly-toml-schema.json`. For example, for [Even Better TOML](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml) VS Code extension, add the following to `.vscode/settings.json`:
+
+```json
+{
+  "evenBetterToml.schema.associations": {
+    "firefly.toml": "https://docs.fireflyzero.com/firefly-toml-schema.json",
+  },
+}
+```
+
+{{< /hint >}}
+
 ## files
 
 The `[files]` optional table lists additional files (like game assets) that you want to include into the ROM.
