@@ -1,0 +1,47 @@
+{
+  "$id": "https://docs.fireflyzero.com/firefly-toml-schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["app_id", "author_id", "app_name", "author_name"],
+  "properties": {
+    "app_id": { "type": "string", "minLength": 1, "maxLength": 16 },
+    "author_id": { "type": "string", "minLength": 1, "maxLength": 16 },
+    "app_name": { "type": "string", "minLength": 1, "maxLength": 40 },
+    "author_name": { "type": "string", "minLength": 1, "maxLength": 40 },
+
+    "version": { "type": "integer", "minimum": 0 },
+    "lang": { "type": "string", "minLength": 1, "maxLength": 16 },
+    "stack_size": { "type": "integer", "minimum": 1, "maximum": 8388608 },
+    "compile_args": { "type": "array", "items": { "type": "string" } },
+    "launcher": { "type": "boolean" },
+    "sudo": { "type": "boolean" },
+
+    "files": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[A-Za-z0-9_\\.-]+$" },
+      "additionalItems": { "type": "object" }
+    },
+    "cheats": {
+      "type": "object",
+      "additionalProperties": { "type": "integer", "minimum": 0 }
+    },
+    "badges": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[1-9][0-9]*$" },
+      "additionalProperties": { "type": "object" }
+    },
+    "boards": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[1-9][0-9]*$" },
+      "additionalProperties": { "type": "object" }
+    },
+    "palettes": {
+      "type": "object",
+      "additionalProperties": { "type": "object" }
+    },
+    "catalog": {
+      "type": "object"
+    }
+  }
+}
