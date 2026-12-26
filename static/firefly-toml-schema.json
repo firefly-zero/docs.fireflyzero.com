@@ -21,35 +21,41 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 40,
-      "description": "The human-readable name of the game. Shown in the launcher. It must use ASCII Latin alphabet. It should use Title Case."
+      "title": "Human-readable name of the game",
+      "description": "Shown in the launcher. It must use ASCII Latin alphabet. It should use Title Case."
     },
     "author_name": {
       "type": "string",
       "minLength": 1,
       "maxLength": 40,
-      "description": "Your name. It will be shown in the launcher next to the app name. It must use ASCII Latin alphabet. Non-latin names have to be transliterated."
+      "title": "Name of the person/team that made the app",
+      "description": "It will be shown in the launcher next to the app name. It must use ASCII Latin alphabet. Non-latin names have to be transliterated."
     },
 
     "version": {
       "type": "integer",
       "minimum": 0,
-      "description": "App version. Used to notify users about updates and to compare app versions in multiplayer."
+      "title": "App version",
+      "description": "Used to notify users about updates and to compare app versions in multiplayer."
     },
     "lang": {
       "type": "string",
       "minLength": 1,
       "maxLength": 16,
-      "description": "The programming language of the app source code. Dictates the build command that is used to build the WebAssembly binary. If not specified, the language will be automatically detected."
+      "title": "Programming language of the app source code",
+      "description": "Dictates the build command that is used to build the WebAssembly binary. If not specified, the language will be automatically detected."
     },
     "stack_size": {
       "type": "integer",
       "minimum": 1,
       "maximum": 8388608,
-      "description": "How many bytes in RAM should be reserved for stack. This can be set only for some languages. Defaults to `16384` (16 Kb)."
+      "title": "How many bytes in RAM should be reserved for stack",
+      "description": "This can be set only for some languages. Defaults to `16384` (16 Kb)."
     },
     "compile_args": {
       "type": "array",
       "items": { "type": "string" },
+      "title": "Extra build CLI arguments",
       "description": "Additional CLI arguments to pass into the command used to build the WebAssembly binary. The command is language-specific: it will be `cargo` for Rust, `tinygo` for Go, `zig` for Zig, etc."
     },
     "launcher": { "type": "boolean" },
@@ -62,24 +68,29 @@
     },
     "cheats": {
       "type": "object",
-      "additionalProperties": { "type": "integer", "minimum": 0 }
+      "additionalProperties": { "type": "integer", "minimum": 0 },
+      "title": "Cheat codes"
     },
     "badges": {
       "type": "object",
       "propertyNames": { "pattern": "^[1-9][0-9]*$" },
-      "additionalProperties": { "type": "object" }
+      "additionalProperties": { "type": "object" },
+      "title": "Achievements"
     },
     "boards": {
       "type": "object",
       "propertyNames": { "pattern": "^[1-9][0-9]*$" },
-      "additionalProperties": { "type": "object" }
+      "additionalProperties": { "type": "object" },
+      "title": "Scoreboards"
     },
     "palettes": {
       "type": "object",
-      "additionalProperties": { "type": "object" }
+      "additionalProperties": { "type": "object" },
+      "title": "Color palettes for images"
     },
     "catalog": {
-      "type": "object"
+      "type": "object",
+      "title": "Metadata for catalog.fireflyzero.com"
     }
   }
 }
